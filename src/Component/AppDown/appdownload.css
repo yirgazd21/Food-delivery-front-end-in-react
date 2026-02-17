@@ -1,0 +1,72 @@
+.app-download {
+  padding: 10px 20px;
+  text-align: center;
+  color: rgb(0, 0, 0);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* center horizontally */
+  justify-content: center;
+}
+
+/* Title */
+.app-download h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  max-width: 700px;
+}
+
+/* Description */
+.app-download p {
+  max-width: 550px;
+  margin-bottom: 40px;
+  font-size: 15px;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+/* Store buttons container */
+.apps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* Images smaller */
+.apps img {
+  width: 140px;     /* minimized */
+  cursor: pointer;
+  transition: all 0.4s ease;
+  border-radius: 12px;
+}
+
+/* Attractive Hover Effect */
+.apps img:hover {
+  transform: translateY(-8px) scale(1.08);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Optional soft floating animation */
+.apps img {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .app-download h2 {
+    font-size: 22px;
+  }
+
+  .apps img {
+    width: 120px;
+  }
+}

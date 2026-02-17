@@ -1,0 +1,85 @@
+.navbar {
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+/* FIXED selector */
+.navbar .logo {
+  width: 150px;
+}
+
+/* Menu */
+.navbar-menu ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  color: rgb(14, 1, 1);
+}
+
+.navbar a {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #ff6b00;
+}
+
+/* Active underline */
+.navbar .active {
+  border-bottom: 2px solid black;
+}
+
+/* FIXED name */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Button */
+.navbar-button {
+  background: transparent;
+  border: 1px solid black;
+  border-radius: 20px;
+  padding: 6px 15px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.navbar-button:hover {
+  background-color: #ff6b00;
+  color: white;
+  border-color: #ff6b00;
+}
+
+/* FIXED name */
+.navbar-search-icon {
+  position: relative;
+}
+
+/* Notification dot */
+.navbar-search-icon .dot {
+  width: 10px;
+  height: 10px;
+  background-color: red;
+  border-radius: 50%;
+  position: absolute;
+  top: -5px;
+  right: -5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar-menu {
+    display: none;
+  }
+
+  .navbar {
+    padding: 15px 20px;
+  }
+}
